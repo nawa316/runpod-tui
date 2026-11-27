@@ -1,5 +1,9 @@
 # runpod-tui
 
+[![CI](https://github.com/nawa316/runpod-tui/actions/workflows/ci.yml/badge.svg)](https://github.com/nawa316/runpod-tui/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/)
+
 TUI kecil (Python + curses) untuk mengelola Runpod Pods langsung dari Termux
 maupun desktop Linux/macOS. Tanpa dependensi pihak ketiga.
 
@@ -82,6 +86,11 @@ cd runpod-tui
 # atau pasang sebagai perintah:
 install -m 755 runpod-tui ~/.local/bin/runpod-tui
 ```
+
+## Kontribusi
+
+Lihat [CONTRIBUTING.md](CONTRIBUTING.md). Ringkasnya: stdlib only,
+`python3 tests/pty_test.py` harus PASS, dan aksi destruktif wajib konfirmasi.
 
 ## Lisensi
 

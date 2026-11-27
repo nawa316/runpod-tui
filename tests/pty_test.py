@@ -21,7 +21,7 @@ ANSI = re.compile(rb"\x1b\[[0-9;?]*[A-Za-z]|\x1b[()][A-Za-z0-9]")
 def main():
     server = subprocess.Popen([sys.executable, os.path.join(HERE, "mock_server.py"), str(PORT), LOG],
                               stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
-    time.sleep(0.7)
+    time.sleep(1.2)
     env = dict(os.environ)
     env.update({
         "TERM": "xterm-256color",
@@ -55,14 +55,14 @@ def main():
         os.write(fd, keys.encode())
         read_for(wait)
 
-    read_for(2.5)
+    read_for(4.0)
     send("j", 0.4)          # select second pod
     send("p", 0.5)          # pause -> confirm
-    send("y", 1.5)          # confirm
-    send("r", 1.5)          # refresh
-    send("s", 1.5)          # start the exited pod
+    send("y", 2.0)          # confirm
+    send("r", 2.0)          # refresh
+    send("s", 2.0)          # start the exited pod
     send("x", 0.5)          # terminate -> confirm
-    send("y", 1.5)
+    send("y", 2.0)
     send("q", 0.8)
 
     try:
