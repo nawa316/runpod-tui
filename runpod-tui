@@ -1,0 +1,3 @@
+#!/usr/bin/env sh
+# Launcher for runpod-tui (no third-party dependencies, Python 3.9+).
+exec python3 "$(dirname "$0")/runpod_tui.py" "$@"
